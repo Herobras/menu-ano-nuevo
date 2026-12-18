@@ -1,0 +1,32 @@
+Cada plato de la carta busca una foto en esta carpeta.
+El nombre tiene que coincidir exactamente. Formato: JPG.
+
+Cuando el archivo está, la página lo muestra sola.
+Mientras no esté, se ve el lugar reservado con este mismo nombre.
+
+fotos/salamin.jpg          Salamín
+fotos/quesos.jpg           Quesos de tres variedades
+fotos/jamon-crudo.jpg      Jamón crudo
+fotos/uvas.jpg             Uvas verdes
+fotos/frutos-secos.jpg     Frutos secos salados
+fotos/focaccia.jpg         Focaccia casera
+fotos/salmas.jpg           Galletitas de maíz Salmas
+fotos/bastones.jpg         Bastones de zanahoria y morrón
+fotos/baba-ganoush.jpg     Baba ganoush con granada
+fotos/hummus.jpg           Hummus
+fotos/dip-remolacha.jpg    Dip de remolacha
+fotos/sandia-feta.jpg      Sandía, queso feta y menta
+fotos/datiles-brie.jpg     Dátiles con brie, nueces, romero y miel
+fotos/cherrys.jpg          Cherrys, queso y albahaca
+fotos/melon-jamon.jpg      Melón, jamón crudo y menta
+fotos/burrata.jpg          Burrata con granada y pistachos
+fotos/zucchini.jpg         Rollitos de zucchini con ricota
+fotos/brochettes.jpg       Brochettes de langostinos
+fotos/rabas.jpg            Rabas
+fotos/bunuelos.jpg         Buñuelos de cebolla
+fotos/dip-emulsion.jpg     Dip de emulsión
+fotos/empanadas.jpg        Empanadas caseras de carne
+fotos/frutillas.jpg        Frutillas con crema
+fotos/mousse.jpg           Mousse de chocolate
+
+Si las fotos salen del celular en HEIC, pasalas a JPG o mandalas por el chat.
