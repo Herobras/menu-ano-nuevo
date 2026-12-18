@@ -4,17 +4,13 @@ El nombre tiene que coincidir exactamente. Formato: JPG.
 Cuando el archivo está, la página lo muestra sola.
 Mientras no esté, se ve el lugar reservado con este mismo nombre.
 
-fotos/salamin.jpg          Salamín
-fotos/quesos.jpg           Quesos de tres variedades
-fotos/jamon-crudo.jpg      Jamón crudo
-fotos/uvas.jpg             Uvas verdes
-fotos/frutos-secos.jpg     Frutos secos salados
-fotos/focaccia.jpg         Focaccia casera
+fotos/picada.jpg           Picada tradicional (una sola foto de la tabla)
+fotos/focaccia.png         Focaccia casera
 fotos/salmas.jpg           Galletitas de maíz Salmas
 fotos/bastones.jpg         Bastones de zanahoria y morrón
 fotos/baba-ganoush.jpg     Baba ganoush con granada
 fotos/hummus.jpg           Hummus
-fotos/dip-remolacha.jpg    Dip de remolacha
+fotos/dip-remolacha.webp   Dip de remolacha
 fotos/sandia-feta.jpg      Sandía, queso feta y menta
 fotos/datiles-brie.jpg     Dátiles con brie, nueces, romero y miel
 fotos/cherrys.jpg          Cherrys, queso y albahaca
